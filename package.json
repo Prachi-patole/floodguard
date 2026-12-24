@@ -1,0 +1,9 @@
+{
+  "name": "floodguard",
+  "private": true,
+  "scripts": {
+    "install:server": "npm install --prefix server",
+    "seed:admin": "npm run seed:admin --prefix server",
+    "dev:server": "npm run dev --prefix server"
+  }
+}
